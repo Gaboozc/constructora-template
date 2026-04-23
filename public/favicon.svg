@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
+  <rect width="44" height="44" rx="4" fill="#1a1a1a"/>
+  <!-- Viga superior -->
+  <rect x="6" y="8"  width="32" height="6" fill="#f5a623"/>
+  <!-- Columna izquierda -->
+  <rect x="6" y="8"  width="7"  height="28" fill="#f5a623" opacity="0.7"/>
+  <!-- Columna derecha -->
+  <rect x="31" y="8" width="7"  height="28" fill="#f5a623" opacity="0.7"/>
+  <!-- Viga inferior -->
+  <rect x="6" y="30" width="32" height="6" fill="#f5a623"/>
+</svg>

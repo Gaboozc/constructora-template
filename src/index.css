@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Variables CSS — tema constructora industrial
+   ============================================================ */
+:root {
+  --color-primary:  #f5a623;   /* CAMBIAR: amarillo acero — acento */
+  --color-bg:       #e8e4df;   /* CAMBIAR: concreto — fondo base */
+  --color-iron:     #1a1a1a;   /* CAMBIAR: negro sólido */
+  --color-cement:   #6b6b6b;   /* texto secundario */
+  --color-border:   rgba(26,26,26,0.1);
+}
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-iron);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--color-bg); }
+::-webkit-scrollbar-thumb { background: var(--color-primary); }
+::selection { background: rgba(245,166,35,0.25); color: #1a1a1a; }
+
+/* ============================================================
+   Utilidades industriales
+   ============================================================ */
+
+/* Fondo oscuro para secciones de contraste */
+.section-dark { background: #1a1a1a; color: #e8e4df; }
+
+/* Patrón de líneas diagonales — textura industrial */
+.pattern-diagonal {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 8px,
+    rgba(245,166,35,0.04) 8px,
+    rgba(245,166,35,0.04) 9px
+  );
+}
+
+/* Línea de medición decorativa — estilo plano técnico */
+.measure-line {
+  position: relative;
+}
+.measure-line::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -20px;
+  width: 12px;
+  height: 1px;
+  background: var(--color-primary);
+}
+
+/* Tag de categoría de proyecto */
+.project-badge {
+  font-family: 'Oswald', sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Barra de progreso animada */
+.progress-bar {
+  height: 3px;
+  background: rgba(245,166,35,0.2);
+  position: relative;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  transform-origin: left;
+}
